@@ -11,7 +11,8 @@ Open `Anaconda Prompt` and run the python program.  This will start up FOQUS and
 > cd foqus/examples/Optimization
 ```
 # Smoke test (short test to insure basic workings)
-- first test
-- second test
-
+## Session --> Open Session
+* Select `foqus/examples/Optimization/BFBCostOpt.foqus`
+## Session --> Add\Update Model to Turbine
+Browse and select `foqus/examples/Optimization/Model_Files/BFB_sinter_config_v6.2.json`
 # Detailed test
