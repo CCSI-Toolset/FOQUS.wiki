@@ -1,9 +1,9 @@
 Here is where a list of test will go.
 
 # Start FOQUS
-Open `Anaconda Prompt`, this will start up FOQUS and ask you to specify a working directory.
+Open `Anaconda Prompt` and run the python program.  This will start up FOQUS and start the select working directory dialog.
 ```
-> python \Program Data\Anaconda2\Scripts\foqus.py
+> python \ProgramData\Anaconda2\Scripts\foqus.py
 ```
 # Smoke test (short test to insure basic workings)
 - first test
