@@ -14,5 +14,8 @@ Open `Anaconda Prompt` and run the python program.  This will start up FOQUS and
 ## Session --> Open Session
 * Select `foqus/examples/Optimization/BFBCostOpt.foqus`
 ## Session --> Add\Update Model to Turbine
-Browse and select `foqus/examples/Optimization/Model_Files/BFB_sinter_config_v6.2.json`
+* Browse and select `foqus/examples/Optimization/Model_Files/BFB_sinter_config_v6.2.json`
+* Name this "BFB"
+## Remove the BFB Cost node from the FOQUS Flowsheet
+## Run
 # Detailed test
