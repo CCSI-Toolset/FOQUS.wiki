@@ -178,3 +178,73 @@ Select "Sensitivity Analysis" and "Total-order", and click "Analyze". Total-orde
 - Right click let the user zoom out back to all the plots
 - Close both figures and go back to "Bayesian Inference of Ensemble" window 
 - Click "Close" to go back to "Analysis of Ensemble" window
+
+## Optimization Under Uncertainty (OUU) Module Testing
+- Go to "OUU" tab
+- Select "Load Model From File" and click "Browse..."
+- Go to the directory "C:\Users\sotorrio1\foqus-1.0.0\examples\OUU\test_suite" and select the file "ouu_optdriver.in"
+
+### Example 1
+- Under "Variables", set variable 1-4 as Z1, variable 5-8 as Z2, and variable 9-12 as Z3
+- Under "Optimization Setup" select the first objective function (default) and select "use model as optimizer" as the "Inner Solver"
+- Under "UQ Setup" and "Discrete Random Variables", click "Browse..."
+- Go to the directory "C:\Users\sotorrio1\foqus-1.0.0\examples\OUU\test_suite" and select the file "x3sample.smp"
+- Go to "Launch/Progress" tab and click "Run OUU"
+- User can see OUU Progress
+
+### Example 2
+- Under "Variables", set variable 1-4 as Z1, variable 5-8 as Z2, and variable 9-12 as Z4
+- Under "Optimization Setup" select the first objective function (default) and select "use model as optimizer" as the "Inner Solver"
+- Under "UQ Setup" and "Continuous Random Variables", select "Generate new sample for Z4"
+- Set "Sample Scheme" to "Latin Hypercube" and set "Sample Size" to 200
+- Go to "Launch/Progress" tab and click "Run OUU"
+- User can see OUU Progress
+
+### Example 3
+- Under "Variables", set variable 1-4 as Z1, variable 5-8 as Z2, and variable 9-12 as Z4
+- Under "Optimization Setup" select the first objective function (default) and select "use model as optimizer" as the "Inner Solver"
+- Under "UQ Setup" and "Continuous Random Variables", select "Generate new sample for Z4"
+- Set "Sample Scheme" to "Latin Hypercube" and set "ample Size" to 200
+- Under "UQ Setup" and "Continuous Random Variables", check the "Use Response Surface" box
+- Go to "Launch/Progress" tab and click "Run OUU"
+- User can see OUU Progress
+
+### Example 4
+- Under "Variables", set variable 1-4 as Z1, variable 5-8 as Z2, variable 9 as Z3, and variable 10-12 as Z4
+- Under "Optimization Setup" select the first objective function (default) and select "use model as optimizer" as the "Inner Solver"
+- Under "UQ Setup" and "Discrete Random Variables", click "Browse..."
+- Go to the directory "C:\Users\sotorrio1\foqus-1.0.0\examples\OUU\test_suite" and select the file "x3sample4.smp"
+- Under "UQ Setup" and "Continuous Random Variables", select "Generate new sample for Z4"
+- Set "Sample Scheme" to "Latin Hypercube" and set "Sample Size" to 100
+- Go to "Launch/Progress" tab and click "Run OUU"
+- User can see OUU Progress
+
+### Example 5
+- Under "Variables", set variable 1-4 as Z1, variable 5-8 as Z2, variable 9 as Z3, and variable 10-12 as Z4
+- Under "Optimization Setup" select the first objective function (default) and select "use model as optimizer" as the "Inner Solver"
+- Under "UQ Setup" and "Discrete Random Variables", click "Browse..."
+- Go to the directory "C:\Users\sotorrio1\foqus-1.0.0\examples\OUU\test_suite" and select the file "x3sample4.smp"
+- Under "UQ Setup" and "Continuous Random Variables", select "Generate new sample for Z4"
+- Set "Sample Scheme" to "Latin Hypercube" and set "Sample Size" to 100
+- Under "UQ Setup" and "Continuous Random Variables", check the "Use Response Surface" box
+- Go to "Launch/Progress" tab and click "Run OUU"
+- User can see OUU Progress
+
+### Example 6
+- Under "Variables", set variable 1-4 as Z1, variable 5-8 as Z2, variable 9 as Z3, and variable 10-12 as Z4
+- Under "Optimization Setup" select the first objective function (default) and select "use model as optimizer" as the "Inner Solver"
+- Under "UQ Setup" and "Discrete Random Variables", click "Browse..."
+- Go to the directory "C:\Users\sotorrio1\foqus-1.0.0\examples\OUU\test_suite" and select the file "x3sample4.smp"
+- Under "UQ Setup" and "Continuous Random Variables", select "Load existing sample for Z4"
+- Go to the directory "C:\Users\sotorrio1\foqus-1.0.0\examples\OUU\test_suite" and select the file "x4sample4.smp"
+- Go to "Launch/Progress" tab and click "Run OUU"
+- User can see OUU Progress
+
+### Example 7
+- Under "Variables", set variable 1-4 as Z1, variable 5-8 as Z2, and variable 9-12 as Z4
+- Under "Optimization Setup" select the first objective function (default) and select "use model as optimizer" as the "Inner Solver"
+- Under "UQ Setup" and "Continuous Random Variables", select "Load existing sample for Z4"
+- Go to the directory "C:\Users\sotorrio1\foqus-1.0.0\examples\OUU\test_suite" and select the file "x4sampleLarge.smp"
+- Under "UQ Setup" and "Continuous Random Variables", check the "Use Response Surface" box and set "Sample Size" to 100
+- Go to "Launch/Progress" tab and click "Run OUU"
+- User can see OUU Progress
