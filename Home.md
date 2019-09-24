@@ -8,7 +8,7 @@
 
 4. Similarly in `docs/sources/conf.py` changes `version` and `release` to the same tag.
 
-5. Check in in those changes above.
+5. Check in those changes above.
 
 6. Create the git tag for that release: `git tag 3.1.0`.
 
