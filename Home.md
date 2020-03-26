@@ -13,10 +13,41 @@
 
    At this point (on the release branch) a `git describe --tags --dirty` should show the release tag (`3.1.0`) and nothing else (not `3.1.0rc0-dirty`, etc.)
 
-5. `git co master` and change `setup.py` and `docs/sources/conf.py` in the same places as above, but now on master change to the next "dev" version, i.e. `3.1.0dev` to `3.2.0dev`.  Stage, check-in these changes and then tag them with a new "dev" tag: i.e. `git tag 3.2.0dev`, then push up to github (`git push --tags` or the tag won't get pushed up.)
+5. Create the pypi package
+
+   _Note that pypi will **not** allow you to replace a package with the same version number (even if you delete the old one).  So keep that in mind before uploading a package to either the main or test site._
+
+   1. Start from a clean conda env:
+      ```
+      conda remove --name ccsi-foqus --all -y       # remove any old conda env
+      conda create --name ccsi-foqus python=3.7 -y  # create an entirely new conda env
+      conda activate ccsi-foqus
+      ```
+   2. In a clean repo on the release tag, get set up to build package:
+      ```
+      git clone git@github.com:CCSI-Toolset/FOQUS.git
+      git co 3.1.0
+      git clean -dfx   # If using an existing repo
+      pip install -r requirements.txt  # or pip install -e .
+      ```
+   3. PyPi build and push to test pypi
+      ```
+      pip install --upgrade setuptools wheel twine
+      python setup.py sdist bdist_wheel  # bdist_wininst  on Windows
+      # Check for any old builds in ./dist/
+      twine upload --repository-url https://test.pypi.org/legacy/ dist/*  # Upload to test pypi
+      ```
+   4. Test package from test PyPi
+      ```
+      pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple ccsi-foqus
+      foqus.py  # Start app
+      ```
+   5. Push to real PyPi
+
+6. `git co master` and change `setup.py` and `docs/sources/conf.py` in the same places as above, but now on master change to the next "dev" version, i.e. `3.1.0dev` to `3.2.0dev`.  Stage, check-in these changes and then tag them with a new "dev" tag: i.e. `git tag 3.2.0dev`, then push up to github (`git push --tags` or the tag won't get pushed up.)
 
    At this point (on master) a `git describe --tags --dirty` should show the dev tag (`3.2.0dev`) and nothing else (not `3.2.0dev-dirty`, etc.)
 
-6. Update readthedocs so that it builds from the new tag and uses that as the default version to display.
+7. Update readthedocs so that it builds from the new tag and uses that as the default version to display.
 
-7. Announce the release.
+8. Announce the release.
