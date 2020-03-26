@@ -26,6 +26,7 @@
    2. In a clean repo on the release tag, get set up to build package:
       ```
       git clone git@github.com:CCSI-Toolset/FOQUS.git
+      cd FOQUS
       git co 3.1.0
       git clean -dfx   # If using an existing repo
       pip install -r requirements.txt  # or pip install -e .
@@ -43,6 +44,9 @@
       foqus.py  # Start app
       ```
    5. Push to real PyPi
+      ```
+      twine upload dist/*
+      ```
 
 6. `git co master` and change `setup.py` and `docs/sources/conf.py` in the same places as above, but now on master change to the next "dev" version, i.e. `3.1.0dev` to `3.2.0dev`.  Stage, check-in these changes and then tag them with a new "dev" tag: i.e. `git tag 3.2.0dev`, then push up to github (`git push --tags` or the tag won't get pushed up.)
 
