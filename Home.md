@@ -29,11 +29,11 @@
       cd FOQUS
       git co 3.1.0
       git clean -dfx   # If using an existing repo
-      pip install -r requirements.txt  # or pip install -e .
-      ```
-   3. PyPi build and push to test pypi
-      ```
       pip install --upgrade setuptools wheel twine
+      ```
+   3. Build and push to test pypi
+      ```
+      pip install -r requirements.txt  # or pip install -e .
       python setup.py sdist bdist_wheel  # bdist_wininst  on Windows
       # Check for any old builds in ./dist/
       twine upload --repository-url https://test.pypi.org/legacy/ dist/*  # Upload to test pypi
