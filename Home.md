@@ -34,7 +34,7 @@
    3. Build and push to test pypi
       ```
       pip install -r requirements.txt  # or pip install -e .
-      python setup.py sdist bdist_wheel  # bdist_wininst  on Windows
+      python setup.py sdist bdist_wheel
       # Check for any old builds in ./dist/
       twine upload --repository-url https://test.pypi.org/legacy/ dist/*  # Upload to test pypi
       ```
