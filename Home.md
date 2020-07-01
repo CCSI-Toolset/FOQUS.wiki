@@ -33,7 +33,7 @@
       ```
    3. Build and push to test pypi
       ```
-      pip install -r requirements.txt  # or pip install -e .
+      pip install .  # Not setup.py or -e or -r requirements.txt
       python setup.py sdist bdist_wheel
       # Check for any old builds in ./dist/
       twine upload --repository-url https://test.pypi.org/legacy/ dist/*  # Upload to test pypi
@@ -41,7 +41,7 @@
    4. Test package from test PyPi
       ```
       pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple ccsi-foqus
-      foqus.py  # Start app
+      foqus  # Start app
       ```
    5. Push to real PyPi
       ```
