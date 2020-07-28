@@ -9,11 +9,13 @@
 
 3. On github create the new release (on the release branch).  This will create the `3.1.0` tag.
 
-4. `git pull` in your local repo to bring down the new release tag and check out the release branch i.e. `git co 3.1_rel`.
+4. Attach as an asset for this new release, the examples subdir as it's own .zip file.
+
+5. `git pull` in your local repo to bring down the new release tag and check out the release branch i.e. `git co 3.1_rel`.
 
    At this point (on the release branch) a `git describe --tags --dirty` should show the release tag (`3.1.0`) and nothing else (not `3.1.0rc0-dirty`, etc.)
 
-5. Create the pypi package
+6. Create the pypi package
 
    _Note that pypi will **not** allow you to replace a package with the same version number (even if you delete the old one).  So keep that in mind before uploading a package to either the main or test site._
 
@@ -48,10 +50,10 @@
       twine upload dist/*
       ```
 
-6. `git co master` and change `setup.py` and `docs/sources/conf.py` in the same places as above, but now on master change to the next "dev" version, i.e. `3.1.0dev` to `3.2.0dev`.  Stage, check-in these changes and then tag them with a new "dev" tag: i.e. `git tag 3.2.0dev`, then push up to github (`git push --tags` or the tag won't get pushed up.)
+7. `git co master` and change `setup.py` and `docs/sources/conf.py` in the same places as above, but now on master change to the next "dev" version, i.e. `3.1.0dev` to `3.2.0dev`.  Stage, check-in these changes and then tag them with a new "dev" tag: i.e. `git tag 3.2.0dev`, then push up to github (`git push --tags` or the tag won't get pushed up.)
 
    At this point (on master) a `git describe --tags --dirty` should show the dev tag (`3.2.0dev`) and nothing else (not `3.2.0dev-dirty`, etc.)
 
-7. Update readthedocs so that it builds from the new tag and uses that as the default version to display.
+8. Update readthedocs so that it builds from the new tag and uses that as the default version to display.
 
-8. Announce the release.
+9. Announce the release.
