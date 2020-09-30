@@ -45,6 +45,8 @@
       pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple ccsi-foqus
       foqus  # Start app
       ```
+      **NOTE:** to install Release Candidate versions (e.g. `3.7.0rc0`) with pip, the full PyPI package version must be specified using the `==` operator, e.g. `ccsi-foqus==3.7.0rc0`
+
    5. Push to real PyPi
       ```
       twine upload dist/*
