@@ -4,7 +4,7 @@
 
 2. Clone repo and checkout release branch, on that release branch in your local clone:
    1. In `setup.py` change `default_version` to be the tag of the release you are creating.  i.e. `3.1.0`
-   2. Similarly in `docs/sources/conf.py` change `version` and `release` to the same tag.
+   2. Similarly in `docs/source/conf.py` change `version` and `release` to the same tag.
    3. Commit and push these changes to github (on the release branch)
 
 3. On github create the new release (on the release branch).  This will create the `3.1.0` tag.
