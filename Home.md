@@ -58,4 +58,8 @@
 
 8. Update readthedocs so that it builds from the new tag and uses that as the default version to display.
 
-9. Announce the release.
+9. Announce the release:
+
+   1. Via an email to the leadership, iab and users lists
+
+   2. A news item on the https://www.acceleratecarboncapture.org site.
