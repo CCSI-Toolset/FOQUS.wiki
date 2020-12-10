@@ -1,5 +1,3 @@
-# Ideas and notes on improving and extending tests in FOQUS
-
 ## Introduction
 
 Prompted by discussion during and after the unofficial "Intro to testing in FOQUS" session in Dec 2020, this page collects various notes and ideas on possible ways to improve and extend tests in FOQUS.
