@@ -59,7 +59,7 @@
 
    At this point (on master) a `git describe --tags --dirty` should show the dev tag (`3.2.0dev`) and nothing else (not `3.2.0dev-dirty`, etc.)
 
-8. Update readthedocs so that it builds from the new tag and uses that as the default version to display.
+8. Update [ReadTheDocs](https://foqus.readthedocs.io) so that it builds from the new tag and uses that as the default version to display.
 
 9. Announce the release:
 
