@@ -9,7 +9,10 @@
 
 3. On github create the new release (on the release branch).  This will create the `3.1.0` tag.
 
-4. Attach as an asset for this new release, the examples subdir as it's own .zip file.
+4. Attach as an asset for this new release, the examples subdir as it's own .zip file:
+   ```
+   zip -r ccsi-foqus-3.8.0-examples.zip examples
+   ```
 
 5. `git pull` in your local repo to bring down the new release tag and check out the release branch i.e. `git co 3.1_rel`.
 
