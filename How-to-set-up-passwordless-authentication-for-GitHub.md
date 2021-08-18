@@ -25,3 +25,9 @@ Examples are (only use one of these):
     git config --global credential.helper 'store --file ~/.creds   # Store unencrypted PAT in ~/.creds
 
 These commands simply just add to your ~/.gitconfig and write in a `[credential]` section.
+
+On MacOS the OSX KeyChain may be used by the `cache` helper.  Run:
+
+    git config -l | grep credential.helper
+
+to see which credential helper is being used.
