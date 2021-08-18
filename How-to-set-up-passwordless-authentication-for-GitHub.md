@@ -28,6 +28,6 @@ These commands simply just add to your ~/.gitconfig and write in a `[credential]
 
 On MacOS the OSX KeyChain may be used by the `cache` helper.  Run:
 
-    git config -l | grep credential.helper
+    git config --get credential.helper
 
 to see which credential helper is being used.
