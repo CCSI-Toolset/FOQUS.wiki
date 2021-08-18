@@ -31,3 +31,7 @@ On MacOS the OSX KeyChain may be used by the `cache` helper.  Run:
     git config --get credential.helper
 
 to see which credential helper is being used.
+
+## Using the conda install of git on Windows
+
+It appears that when installing git in a conda environment (via `conda install git`) the above Git Credential Manager is also installed.  So that step of installing it, could be replaced with installing git via conda instead.
