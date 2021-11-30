@@ -25,7 +25,7 @@
    1. Start from a clean conda env:
       ```
       conda remove --name ccsi-foqus --all -y       # remove any old conda env
-      conda create --name ccsi-foqus python=3.7 -y  # create an entirely new conda env
+      conda create --name ccsi-foqus python=3.8 -y  # create an entirely new conda env
       conda activate ccsi-foqus
       ```
    2. In a clean repo on the release tag, get set up to build package:
