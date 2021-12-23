@@ -45,8 +45,8 @@
       # check the size of the directory, PyPI upload with fail if it's > 100 MB
       ls -lh dist/*
       _maxsize=100000  # 100 MB
-      _dirsize=$(du -s dist/ | cut -f 1) ; echo $_dirsize
-      [ "$_dirsize" -lt "$_maxsize" ]
+      _dirsize=$(du -sk dist/ | cut -f 1) ; echo $_dirsize
+      [ "$_dirsize" -lt "$_maxsize" ] || echo "too big!"
       # if larger, you can delete examples and re-create sdist/bdist_wheel
       # Check for any old builds in ./dist/
       twine upload --repository-url https://test.pypi.org/legacy/ dist/*  # Upload to test pypi
