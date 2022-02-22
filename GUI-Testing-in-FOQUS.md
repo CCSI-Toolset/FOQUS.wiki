@@ -1,5 +1,3 @@
-# FOQUS GUI Testing
-
 ## Motivation
 
 - The FOQUS codebase has low test coverage
