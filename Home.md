@@ -52,11 +52,18 @@
       twine upload --repository-url https://test.pypi.org/legacy/ dist/*  # Upload to test pypi
       ```
    4. Test package from test PyPi
+      In a new conda env, in an empty dir:
       ```
       pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple ccsi-foqus
       foqus  # Start app
       ```
       **NOTE:** to install Release Candidate versions (e.g. `3.7.0rc0`) with pip, the full PyPI package version must be specified using the `==` operator, e.g. `ccsi-foqus==3.7.0rc0`
+
+      Capture the specific versions installed at this point in time:
+      ```
+      pip freeze > requirements_3.14.0rc0.txt
+      ```
+      Then upload that `requirements_<rel>.txt` file as an asset in the GitHub page for this release.
 
    5. Push to real PyPi
       ```
