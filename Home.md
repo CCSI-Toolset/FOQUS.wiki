@@ -25,7 +25,7 @@
    1. Start from a clean conda env:
       ```
       conda remove --name ccsi-foqus --all -y       # remove any old conda env
-      conda create --name ccsi-foqus python=3.8 -y  # create an entirely new conda env
+      conda create --name ccsi-foqus python=3.9 -y  # create an entirely new conda env
       conda activate ccsi-foqus
       ```
    2. In a clean repo on the release tag, get set up to build package:
@@ -34,7 +34,7 @@
       cd FOQUS
       git co 3.1.0
       git clean -dfx   # If using an existing repo
-      pip install --upgrade setuptools wheel twine
+      pip install --upgrade setuptools wheel twine pip
       ```
       
 
