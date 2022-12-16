@@ -40,7 +40,7 @@
 
    3. Build and push to test pypi
       ```
-      pip install .  # Not setup.py or -e or -r requirements.txt
+      pip install --no-cache-dir .  # Not setup.py or -e or -r requirements.txt
       python setup.py sdist bdist_wheel
       # check the size of the directory, PyPI upload with fail if it's > 100 MB
       ls -lh dist/*
