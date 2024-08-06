@@ -17,7 +17,8 @@ conda create --name ccsi-foqus -y -c conda-forge python=3.10 pywin32=306
 conda activate ccsi-foqus 
 ```
 
-### install dev dependencies
+### install dependencies
+- install FOQUS and development/testing dependencies
 - install PSUADE v1.9
 - test psuade executable is working
 ```sh
