@@ -1,4 +1,4 @@
-# How to run FOQUS's GUI tests
+# How to run FOQUS's Automated tests ( GUI and non-GUI )
 
 - Unless otherwise noted, all commands should be run from the repository root (i.e. the parent of the `.git` directory).
 
