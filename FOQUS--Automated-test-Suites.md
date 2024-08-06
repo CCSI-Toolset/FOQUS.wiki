@@ -25,7 +25,13 @@ conda install -c conda-forge -c CCSI-Toolset psuade-lite
 psuade --help
 ```
 
-### Run pytest
+### Run pytest non-GUI
+
+```sh
+pytest --pyargs foqus_lib -x -v -m "not gui"
+```
+
+### Run pytest GUI
 
 ```sh
 pytest --pyargs foqus_lib -x -v -m "gui" --qtbot-slowdown-wait-ms=100
