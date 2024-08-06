@@ -9,8 +9,13 @@
 ```sh
 # create new Conda environment
 conda create --name ccsi-foqus -c conda-forge python=3.10 pywin32=306
+conda install -y git
 # activate Conda env
 conda activate ccsi-foqus  
+# Clone the repo/checkout release tag
+git clone https://github.com/CCSI-Toolset/FOQUS.git
+git fetch --all --tags --prune
+git checkout tags/3.22.0 -b branch-3.22.0
 # install dev dependencies
 pip install -r requirements-dev.txt
 # install PSUADE
