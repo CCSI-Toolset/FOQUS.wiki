@@ -2,6 +2,8 @@
 
 - Unless otherwise noted, all commands should be run from the repository root (i.e. the parent of the `.git` directory).
 - These directions should be followed when making a new release 
+- Before finalizing a release all the tests must pass
+
 
 ## Steps
 
