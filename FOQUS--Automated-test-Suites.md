@@ -42,7 +42,7 @@ pytest --pyargs foqus_lib -x -v -m "not gui"
 pytest --pyargs foqus_lib -x -v -m "gui" --qtbot-slowdown-wait-ms=100
 ```
 
-### Expected results
+#### Expected results
 
 - This should take a few minutes
   - The `-x` flag makes pytest exit immediately after the first failure
