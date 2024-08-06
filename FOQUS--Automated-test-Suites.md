@@ -9,7 +9,7 @@
 
 ```sh
 # create new Conda environment
-conda create --name ccsi-foqus -c conda-forge python=3.10 pywin32=306
+conda create --name ccsi-foqus -y -c conda-forge python=3.10 pywin32=306
 conda install -y git
 # activate Conda env
 conda activate ccsi-foqus  
