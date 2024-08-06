@@ -1,7 +1,8 @@
-# How to run FOQUS's Automated tests ( GUI and non-GUI )
+# Description
 
 - Unless otherwise noted, all commands should be run from the repository root (i.e. the parent of the `.git` directory).
 - These directions should be followed when making a new release 
+
 ## Steps
 
 ### Setup environment
