@@ -7,8 +7,10 @@
 ### Setup environment
 
 ```sh
+# create new Conda environment
+conda create --name ccsi-foqus -c conda-forge python=3.10 pywin32=306
 # activate Conda env
-conda activate ccsi-foqus  # or create new Conda environment
+conda activate ccsi-foqus  
 # install dev dependencies
 pip install -r requirements-dev.txt
 # install PSUADE
