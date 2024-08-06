@@ -18,12 +18,12 @@ conda activate ccsi-foqus
 ```
 
 ### install dev dependencies
-- install PSUADE
-- check that psuade is installed
+- install PSUADE v1.9
+- test psuade executable is working
 ```sh
 cd FOQUS
 pip install -r requirements-dev.txt
-conda install -c conda-forge -c CCSI-Toolset psuade-lite
+conda install -c conda-forge -c CCSI-Toolset psuade-lite=1.9
 psuade --help
 ```
 
