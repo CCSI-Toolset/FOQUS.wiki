@@ -66,6 +66,9 @@ Open `Anaconda Prompt` and run the python program.  This will start up FOQUS and
 - Click "OK" to close the "Preview Inputs" window and go back to "Simulation Ensemble Setup" window
 - Click "Done" to close the "Simulation Ensemble Setup"
 - In the "Simulation Ensemble Table" click "Launch"
+<img width="934" alt="Screenshot 2025-01-16 at 7 18 05 PM" src="https://github.com/user-attachments/assets/588ace08-880e-47e1-bef9-531be0f2cec4" />
+
+
 - "FOQUS Run Finished" window pops up showing the amount of successful runs. Click "OK" to close it
 - Click "Delete Selected" to delete the ensemble from the "Simulation Ensemble Setup"
 - Click "Load from File..." button
