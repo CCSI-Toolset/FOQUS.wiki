@@ -8,7 +8,7 @@ Open `Anaconda Prompt` and run the python program.  This will start up FOQUS and
 # Get FOQUS Source Code
 ```
 > git clone https://$USERNAME:$PASSWORD@github.com/CCSI-Toolset/foqus
-> cd foqus/examples/Optimization
+> cd foqus/examples/test-files/Optimization
 ```
 # Smoke test (short test to insure basic workings)
 ## Session --> Open Session
