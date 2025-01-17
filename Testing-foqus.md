@@ -53,6 +53,8 @@ Open `Anaconda Prompt` and run the python program.  This will start up FOQUS and
 - Right click let the user zoom out back to all the plots
 - Close the figure and go back to "Preview Inputs" window
 - Select two inputs and click "Graph 2-D Scatter (2 Inputs Only)". Scatter plot is generated
+<img width="1002" alt="Screenshot 2025-01-16 at 7 10 09 PM" src="https://github.com/user-attachments/assets/73e23076-7596-4f59-899c-51565b4fc567" />
+
 - Close the figure and go back to "Preview Inputs" window
 - Select all inputs and click "Graph Distribution". Distribution plots are generated
 - Left click let the user zoom in on each individual distribution plot
