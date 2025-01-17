@@ -57,6 +57,9 @@ Open `Anaconda Prompt` and run the python program.  This will start up FOQUS and
 
 - Close the figure and go back to "Preview Inputs" window
 - Select all inputs and click "Graph Distribution". Distribution plots are generated
+<img width="995" alt="Screenshot 2025-01-16 at 7 12 40 PM" src="https://github.com/user-attachments/assets/c5fddcbb-83c1-43b4-b681-43619dd2660c" />
+
+
 - Left click let the user zoom in on each individual distribution plot
 - Right click let the user zoom out back to all the plots
 - Close the figure and go back to "Preview Inputs" window
