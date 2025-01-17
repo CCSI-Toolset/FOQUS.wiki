@@ -21,19 +21,8 @@ Open `Anaconda Prompt` and run the python program.  This will start up FOQUS and
 # Detailed test
 
 # Sotorrio's Example
-## Installation
-- Go to https://github.com/CSSI-Toolset/foqus/releases
-- Under "Internal 2018 Feb release", click on "Source code (zip)"
-- Select "Save File" and click "OK"
-- After file is downloaded, "Extract All" in the directory "C:\Users\sotorrio1\foqus-1.0.0"
-- Go to Windows Terminal and type the following commands:
-
-`cd foqus-1.0.0`
-
-`python setup.py install`
 
 ## Opening FOQUS
-- Type the following command in the Windows Terminal (make sure you are in the foqus-1.0.0 directory):
 
 `python foqus.py`
 
@@ -46,7 +35,7 @@ Open `Anaconda Prompt` and run the python program.  This will start up FOQUS and
 - Click on the arrow right next to the "Session" tab and click "Open Session..."
 - FOQUS asks the user "Do you want to save your current session before loading another session?"
 - Since this is the first session we are loading and there is no current session, click "No" and the browsing window shows up
-- Go to "C:\Users\sotorrio1\foqus-1.0.0\examples\UQ" and select the file "Rosenbrock_no_vectors.foqus"
+- Go to "foqus\examples\tutorial_files\UQ\Tutorial_1" and select the file "Rosenbrock_no_vectors.foqus"
 - Go to "Uncertainty" tab
 - Click "Add New..." 
 - In the "Add New Ensemble - Model Selection" window make sure "Use flowsheet" is selected and click "OK"
@@ -57,6 +46,9 @@ Open `Anaconda Prompt` and run the python program.  This will start up FOQUS and
 - Click "Generate Samples" button. Samples are generated
 - Go to "Preview Samples"
 - Select all inputs and click "Graph 1-D Scatter". Scatter plots are generated
+<img width="999" alt="Screenshot 2025-01-16 at 7 03 37 PM" src="https://github.com/user-attachments/assets/1968b664-a949-457c-ac29-326d5670fc92" />
+
+
 - Left click let the user zoom in on each individual scatter plot
 - Right click let the user zoom out back to all the plots
 - Close the figure and go back to "Preview Inputs" window
@@ -75,6 +67,10 @@ Open `Anaconda Prompt` and run the python program.  This will start up FOQUS and
 - Go to the directory "C:\Users\sotorrio1\foqus-1.0.0\examples\UQ" and select the file "lptau20k_10inputs_4outputs.filtered"
 - In the "Simulation Ensemble Table" click "Analyze"
 - "Analysis of Ensemble" window opens
+
+
+
+
 
 ### Wizard Mode
 - Make sure you are in "Wizard" mode
